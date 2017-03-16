@@ -25,7 +25,8 @@ The home page now consists of a button which direct to a browser in app.
 
 **Home Page:**
 
-![HomePage](https://github.com/SruthiGelivi/ASE-LabAssignment8/blob/master/Documentation/Web-HomePage.png)
+![](https://github.com/SruthiGelivi/ASE-LabAssignment8/blob/master/Documentation/HomePage1.png)
+
 
 On clicking the OpenBrowser button, the umkc.edu website is opened in the app.
 Enter the text in the field provided and click on Classify button to get the mood analysis for the text entered and on clicking the Get info button, we get the Definition of the word and an example sentence of the word entered in the text field.
