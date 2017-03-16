@@ -9,11 +9,11 @@ The home page now consists of a button which direct to a browser in app.
 
 Login Page:
 
-
+![](https://github.com/SruthiGelivi/ASE-LabAssignment8/blob/master/Documentation/loginweb.JPG)
 
 Register Page:
 
-
+![](https://github.com/SruthiGelivi/ASE-LabAssignment8/blob/master/Documentation/Register.JPG)
 
 Login Screen:
 
